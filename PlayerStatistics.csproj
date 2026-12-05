@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <RootNamespace>PlayerStatistics</RootNamespace>
+    <AssemblyName>PlayerStatistics</AssemblyName>
+    <Version>1.0.0</Version>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <NoWarn>$(NoWarn);CS1591;CS0618</NoWarn>
+  </PropertyGroup>
+
+  <!-- Все DLL из папки libs рядом с проектом (Assembly-CSharp, UnityEngine*, SDG.NetTransport,
+       com.rlabrecque.steamworks.net, Rocket.API, Rocket.Core, Rocket.Unturned) -->
+  <ItemGroup>
+    <Reference Include="libs\*.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression" />
+  </ItemGroup>
+
+</Project>

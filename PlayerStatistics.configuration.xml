@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PlayerStatsConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- Как часто сохранять статистику на диск (минуты) -->
+  <AutosaveMinutes>5</AutosaveMinutes>
+  <!-- Сколько игроков показывать в /topstats -->
+  <TopCount>10</TopCount>
+</PlayerStatsConfiguration>
